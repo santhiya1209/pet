@@ -1,0 +1,1203 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins';
+}
+.navbar {
+    background-color:#2CBBC3;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:100%;
+    height: 100px;
+}
+
+.logo-title img {
+    display: flex;
+    align-items: center;
+    width:50px;
+  
+}
+.logo {
+    display:flex;
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    margin-right: 10px;
+    width:50px;
+    height: 50px;
+}
+
+.title1 {
+    color: white;
+    font-size: 20px;
+}
+
+.search-bar {
+    display: flex;
+    border-radius: 25px;
+}
+
+.search-bar button {
+  display: flex; /* Allows icon and text to sit side-by-side */
+  align-items: center; /* Vertically centers icon and text */
+  padding: 8px 15px;
+  background-color: white;
+  color: black;
+  width:600px;
+  height: 30px;
+  font-size:12px;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+button i {
+  margin-right: 5px; /* Adds space between icon and text */
+}
+
+.nav-icons {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-icons li {
+    margin-right: 20px;
+}
+
+.nav-icons li a {
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.nav-icons li a:hover {
+    color: #ddd;
+}
+/* Navbar container */
+.navbar1 {
+  overflow: hidden;
+  background-color: #0d5558;
+  font-family: 'poppins';
+  font-size: 32px;
+  width:100vw;
+}
+
+/* Links inside the navbar */
+.navbar1 a {
+  float: left;
+  font-size: 32px;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* The dropdown container */
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+.offer-container {
+  position: relative; /* Establish a positioning context for the image and text */
+  width: 10%; /* Or set a specific width for the container */
+  height: 40px; /* Allow the height to adjust based on the image's aspect ratio */
+  overflow: hidden; /* Hide any overflowing parts of the image during zoom */
+  margin: 0 auto; /* Center the container */
+  float:left;
+}
+
+.offer-image {
+  width: 100%; /* Make the image responsive within its container */
+  height: auto; /* Maintain aspect ratio */
+  transition: transform 0.3s ease-in-out; /* Smooth transition for the zoom effect */
+}
+
+.offer-text {
+  position: absolute; /* Position the text absolutely within the container */
+  bottom: 0;
+  left: 0;
+  right: 0;
+  
+  color: white;
+  font-size: 20px;
+  padding: 10px;
+  text-align: left;
+}
+
+.offer-container:hover .offer-image {
+  transform: scale(1.2); /* Zoom in by 20% on hover */
+}
+
+/* Dropdown button */
+.dropdown .dropbtn {
+  font-size: 12px;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font: inherit; /* Important for vertical align on mobile phones */
+  margin: 0; /* Important for vertical align on mobile phones */
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color:#7baeb1;
+  width: 50%;
+  height: 400px;
+  left: 0;
+  font-size: 24px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Mega Menu header, if needed */
+.dropdown-content .header {
+  background: red;
+  padding: 16px;
+  color: white;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 20%;
+  padding: 5px;
+  background-color:#7baeb1;
+  
+  height: 300px;
+}
+
+/* Style links inside the columns */
+.column a {
+  float: none;
+  color: black;
+  padding: 16px;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  text-align: left;
+}
+
+/* Add a background color on hover */
+.column a:hover {
+  background-color: #ddd;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+h3{
+  color:red
+}
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .container1 img  {
+    background-size: contain; /* or cover */
+    height: 200px;
+  }
+}
+
+/*rounded images*/
+
+.image-gallery {
+  display: flex; /* Establish a flex container */
+  flex-wrap: wrap; /* Allow items to wrap onto multiple lines */
+  justify-content: center; /* Center items horizontally */
+  gap: 16px; /* Add spacing between images */
+  background-color: #ddd;
+  padding:20px;
+  margin:10px;
+}
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(200px, 1fr)
+  ); /* Responsive columns */
+  gap: 16px; /* Add spacing between images */
+}
+
+.gallery-item img {
+  width: 200px; /* Make images fill their container */
+  height: 200px; /* Or a fixed height, consider using aspect-ratio */
+  object-fit: cover; /* Crop to fit while maintaining aspect ratio */
+  border-radius: 50%; /* Rounded shape */
+  padding: 0px;
+  margin:3px;
+  border: 8px solid black;
+ 
+
+}
+.gallery-item {
+  width: 200px; /* Or a percentage value for responsiveness */
+  aspect-ratio: 1 / 1; /* Maintain a 1:1 aspect ratio */
+  overflow: hidden; /* Hide overflow if image overflows */
+  border-radius: 50%;
+  
+}
+.gallery-item img:hover {
+  transform: scale(1.1); /* Zoom effect on hover */
+
+}
+@media (max-width: 768px) {
+  .image-gallery {
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(150px, 1fr)
+    ); /* Adjust column count for smaller screens */
+  }
+}
+
+/* For even smaller screens (e.g., mobile) */
+@media (max-width: 480px) {
+  .image-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+}
+
+.container2 {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+.trapezoid-with-text {
+  background-color: #080855; /* Blue background for the trapezoid */
+  color: white; /* Text color */
+  width: 340px; /* Adjust width as needed */
+  height: 50px; /* Adjust height as needed */
+  clip-path: polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%); /* Defines the trapezoid shape */
+  display: flex; /* Use flexbox for easy centering */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  font-family: sans-serif;
+  font-size: 1.2em;
+}
+
+ .trapezoid-with-text .text-content {
+  /* No special styles needed here unless you want to override something from the parent */
+  white-space: nowrap; /* Keeps the text on a single line */
+  color:white;
+}
+    .offer-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%); /* Center the text */
+      color: white;
+      font-family: 'poppins', sans-serif;
+      font-size: 1.4em;
+      font-weight: bold;
+      text-align: center;
+    }
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color:black;
+}
+
+.product-grid {
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Ensures content respects border-radius */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  
+}
+
+.semicircle-top {
+    position: relative;
+    width: 100%;
+    height: 100px; /* Adjust as needed */
+    overflow: hidden;
+    background-color: red; /* Placeholder color, ideally the color of your semicircle */
+    border-bottom-left-radius: 50% 100%; /* Creates the semicircle shape */
+    border-bottom-right-radius: 50% 100%;
+}
+
+.semicircle-top img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image covers the area */
+    display: block;
+}
+
+.product-card h3 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+.product-card p {
+    color: #666;
+    padding: 0 15px;
+    flex-grow: 1;
+}
+
+
+.product-card button {
+   width: 300px; /* Adjust as needed */
+  height: 70px; /* Half the height of a full octagon */
+  background-color: #0c0552;
+  padding: 10px;
+  color: white;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+  line-height:10px;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;
+    border: none; /* Or any desired background */
+  /* Define the clip-path for a semi-octagon */
+  clip-path: polygon(
+    15% 0%, /* Top-left angled corner */
+    85% 0%, /* Top-right angled corner */
+    100% 50%, /* Right middle point */
+    0% 50% /* Left middle point */
+  );  
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*product card2*/
+.container4 {
+    display: flex; /* Use flexbox for a flexible layout */
+    flex-wrap: wrap; /* Allow cards to wrap to the next row */
+    justify-content: space-around; /* Distribute cards evenly with space between them */
+    width: 100%;
+    padding: 20px;
+    gap:10px  20px;
+    height: 300px; /* Limit the maximum width of the container */
+    margin: 10px; /* Center the container on the page */
+}
+
+.product-card1 {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 15px;
+    background-color:  #eddbcb ;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex: 1 1 30%; /* Set initial size and allow growth, aiming for 3 columns */
+    min-width: 280px; /* Minimum width for a card to prevent squishing */
+    max-width: 350px; /* Maximum width for a card */
+}
+
+.product-card1 img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border: 2px solid black;
+     border-radius: 10px;
+
+}
+
+.product-card1 h3 {
+    margin-bottom: 10px;
+        color:black;
+
+}
+
+.product-card1 p {
+    font-size: 0.9em;
+    color:black;
+    margin-bottom: 15px;
+}
+
+.star-rating {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.star-rating::before { /*  Using a pseudo-element for simplicity with one star */
+    content: "★";
+    color: gold;
+    font-size: 1.5em;
+}
+
+.product-card1 button {
+    background-color: red;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    width:50%;
+    font-size: 18px;
+    border-radius: 5px;
+    font-family: 'poppins';
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .product-card1 {
+        flex: 1 1 45%; /* Two columns on medium screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .product-card1 {
+        flex: 1 1 90%; /* Single column on small screens */
+    }
+}
+
+.container5{
+    display: flex; /* Use flexbox for a flexible layout */
+    flex-wrap: wrap; /* Allow cards to wrap to the next row */
+    justify-content: space-around; /* Distribute cards evenly with space between them */
+    width: 100%;
+    padding: 20px;
+    gap:10px  20px;
+    height: 300px; /* Limit the maximum width of the container */
+    margin: 10px; /* Center the container on the page */
+}
+
+.product-card2 {
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    background-color: #eddbcb  ;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex: 1 1 30%; /* Set initial size and allow growth, aiming for 3 columns */
+    min-width: 280px; /* Minimum width for a card to prevent squishing */
+    max-width: 350px; /* Maximum width for a card */
+}
+
+.product-card2 img {
+    max-width: 100%;
+    height: auto;
+     border: 2px solid black;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.product-card2 h3 {
+    margin-bottom: 10px;
+}
+
+.product-card2 p {
+    font-size: 0.9em;
+    color: red;
+    margin-bottom: 15px;
+}
+
+.star-rating {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.star-rating::before { /*  Using a pseudo-element for simplicity with one star */
+    content: "★";
+    color: gold;
+    font-size: 1.5em;
+}
+
+.product-card2 button {
+    background-color: red;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    width:50%;
+    font-size: 18px;
+    border-radius: 5px;
+    font-family: 'poppins';
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .product-card2 {
+        flex: 1 1 45%; /* Two columns on medium screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .product-card2 {
+        flex: 1 1 90%; /* Single column on small screens */
+    }
+}
+
+
+
+
+
+/*gradient*/
+.gradient-container {
+  display: flex; /* Use flexbox for easy horizontal alignment */
+  justify-content: space-between; /* Space out the content and images */
+  align-items: center; /* Vertically center the items */
+  width: 100%;
+  gap:50px;
+  height: 300px; /* Adjust height as needed */
+  background: linear-gradient(to right, #3713c7, #ff00ae, #9e8835, #1bc5d5, #46d1f0, #3eb7cd, #9400d3); /* Multicolor gradient */
+  padding: 20px;
+  box-sizing: border-box; /* Include padding in the element's total width and height */
+}
+
+.left-image, .right-image {
+  width: 280px; /* Adjust image size as needed */
+  height: auto; /* Maintain aspect ratio */
+  background-color: #3713c7;
+}
+
+.content {
+  text-align: center;
+  color: white; /* Adjust text color for contrast */
+}
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .gradient-container {
+        flex-direction: column; /* Stacks items vertically on smaller screens */
+    }
+
+    .image-left, .image-right, .content {
+        flex: auto; /* Reverts to default flex behavior for vertical stacking */
+        width: 100%; /* Occupies full width on smaller screens */
+        padding: 20px 10px;
+    }
+}
+
+.container7{
+  background-color: #a2e5f4;
+  width:100%;
+  height: 100px;
+  text-align: center;
+  padding: 20px;
+  margin : 10px;
+}
+
+@media (max-width: 768px) {
+    .container7 {
+        flex-direction: column; /* Stacks items vertically on smaller screens */
+    }
+  }
+/*toggle*/
+
+.container8{
+  background-color:  #1bc5d5;
+}
+.toggle-container {
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+     height: 200px;
+      display: inline-block;
+    width: 150px; 
+    height: 60px;
+    border-radius: 25px;
+    font-family: 'poppins';
+}
+
+.toggle-checkbox {
+    display: none; 
+}
+
+.toggle-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.toggle-text {
+    flex: 1;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+    z-index: 1;
+    transition: color 0.3s ease;
+}
+
+.toggle-text.dog {
+    color: #333; 
+}
+
+.toggle-text.cat {
+    color: #fff; 
+}
+
+.toggle-slider {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: calc(50% - 4px);
+    height: calc(100% - 4px);
+    background-color: Red;
+    border-radius: 18px;
+    transition: transform 0.3s ease;
+}
+
+.toggle-checkbox:checked + .toggle-label .toggle-slider {
+    transform: translateX(100%);
+}
+
+.toggle-checkbox:checked + .toggle-label .toggle-text.dog {
+    color: #fff;
+}
+
+.toggle-checkbox:checked + .toggle-label .toggle-text.cat {
+    color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .toggle-container {
+        width: 120px;
+        height: 35px;
+    }
+    .toggle-label {
+        border-radius: 17px;
+    }
+    .toggle-slider {
+        border-radius: 15px;
+    }
+}
+/*container9*/
+.container9{
+    display: flex; /* Use flexbox for a flexible layout */
+    flex-wrap: wrap; /* Allow cards to wrap to the next row */
+    justify-content: space-around; /* Distribute cards evenly with space between them */
+    width: 100vw;
+    padding: 20px;
+    gap:10px  30px;
+    height: 80vh; /* Limit the maximum width of the container */
+    margin: 10px;
+    background-color: #1bc5d5; /* Center the container on the page */
+}
+
+.product-card5 {
+  
+    padding: 20px;
+    margin: 15px;
+    background-color:white ;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex: 1 1 30%; /* Set initial size and allow growth, aiming for 3 columns */
+    min-width: 280px; /* Minimum width for a card to prevent squishing */
+    max-width: 350px; /* Maximum width for a card */
+}
+
+.product-card5 img {
+    max-width: 100%;
+    height: 200px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.product-card5 h3 {
+    margin-bottom: 10px;
+    color: black;
+    font-size: 24px;
+
+}
+
+.product-card5 p {
+    font-size: 0.9em;
+    color: black;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.product-card5 button {
+    background-color: red;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    width:50%;
+    font-size: 18px;
+    font-family: 'poppins';
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .product-card5 {
+        flex: 1 1 45%; /* Two columns on medium screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .product-card5 {
+        flex: 1 1 90%; /* Single column on small screens */
+    }
+}
+body {
+           background-color: white; /* Sets the background color of the entire page */
+            }
+            .my-div {
+                background-color: #f0f8ff; /* Sets background for a specific div using hex code */
+                width:100%;
+                height: 70px;
+            }
+
+ .container10 {
+  display: flex; /* Arrange cards horizontally */
+  justify-content: space-around; /* Equal spacing around cards */
+  align-items: flex-start; /* Align cards to the top */
+  padding: 20px;
+  background-color: rgb(193, 225, 238);
+  height: 600px;
+}
+
+.card {
+  width: 500px;
+  height: 300px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 10px;
+  background-image: linear-gradient(rgb(40, 37, 37), rgb(151, 151, 133), rgb(30, 33, 30));
+
+}
+
+
+.card-content {
+  margin-bottom: 35px;
+  text-align: left;
+  padding: 20px;
+  margin-left: 20px;
+   /* Spacing between content and image (if present) */
+}
+
+.outlined-text {
+    /* Set the inline text color to black */
+    color: black; 
+    /* Apply a golden outline using -webkit-text-stroke */
+    -webkit-text-stroke: 1px rgb(228, 101, 27); /* Adjust thickness (2px) as needed */
+    font-size: 24px; /* Example font size */
+    font-family: 'poppins'; /* Example font family */
+}
+.card-image {
+  
+  width: 100%;
+  height: 100px;
+}
+
+.card-image img {
+  width:100px;
+ float:right;
+  margin-right:28px;
+}
+.outside-text {
+  position:relative;
+  top:10px;
+  margin-bottom: 10px; /* Add space between the card and the text */
+  color: black;
+  text-align: left;
+  font-size: 26px; 
+   
+}  
+
+    .container11 {
+        display: flex; /* Enables Flexbox layout */
+        justify-content: center; /* Centers content horizontally */
+        align-items: center; /* Centers content vertically */
+        min-height: 50vh; /* Ensures container takes full viewport height for vertical centering */
+        /* Optional: Add a background or border to visualize the container */
+        background-color: #f0f0f0; 
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 36px;
+        border-radius: 25px;
+        background-color: #0d5558;
+        color:white;
+      
+    
+    }
+
+  /*cards*/
+  .card-container {
+  display: flex; /* Enables Flexbox */
+  flex-wrap: wrap; /* Allows cards to wrap to new lines */
+  justify-content: center; /* Centers cards horizontally */
+  gap: 30px; /* Space between cards */
+  padding: 20px;
+  background-color: #cbe2fa;
+}
+
+.visiting-card {
+  display: flex; /* Enables Flexbox for icon and text */
+  align-items: center; /* Aligns icon and text vertically */
+  background-color: #f8f8f8;
+  border: 3px solid rgb(34, 51, 237);
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  flex: 1 1 calc(50% - 20px); /* Two columns, responsive width */
+  width: 500px; /* Max width for individual cards */
+  box-sizing: border-box; /* Include padding and border in width */
+}
+
+.icon-wrapper {
+  margin-right: 15px;
+}
+
+.icon {
+  font-size: 2.5em; /* Adjust icon size */
+  color: #333;
+}
+
+.text-content {
+  flex-grow: 1;
+  
+  color:black;
+   
+}
+
+.text-content h3 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.text-content p {
+  margin: 0;
+  font-size: 18px;
+  font-family: 'poppins';
+  color:black;
+}
+
+/* Media query for smaller screens (e.g., mobile) */
+@media (max-width: 768px) {
+  .visiting-card {
+    flex: 1 1 100%; /* Full width on smaller screens */
+    max-width: none; /* Remove max-width constraint */
+  }
+}
+
+.container12 {
+    display: flex; /* Enables Flexbox for layout */
+    flex-direction: column; /* Stacks items vertically by default */
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    margin: 0 auto; 
+    float : left;/* Centers the container */
+}
+
+.faq-header {
+    text-align: left; /* Aligns heading to the left */
+    margin-bottom: 20px;
+}
+
+.faq-header h1 {
+    color: black;
+    font-size: 2em;
+}
+
+.faq-content {
+    flex-grow: 1; /* Allows content to take available space */
+}
+
+.faq-item {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+  
+}
+
+.faq-item:last-child {
+    border-bottom: none; /* Removes border from the last item */
+}
+
+.faq-item h3 {
+    color: black;
+    font-size: 1.2em;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.faq-item p {
+    color: black;
+    line-height: 1.6;
+}
+
+/* Responsive adjustments */
+    /* Mobile-first: Styles for screens up to a certain width (e.g., 767px) */
+    @media (max-width: 767px) {
+        .product-card5-container9 {
+            flex-direction: column; /* Stack cards vertically */
+        }
+        .product-card5 {
+            width: 90%; /* Occupy most of the width */
+            margin-bottom: 20px;
+        }
+    }
+@media (min-width: 768px) {
+    .container{
+        flex-direction: row; /* Arranges items horizontally on larger screens */
+        justify-content: space-between; /* Distributes space between header and content */
+        align-items: flex-start; /* Aligns items to the top */
+    }
+
+    .faq-header {
+        flex: 0 0 200px; /* Fixed width for header on larger screens */
+        margin-right: 30px;
+        margin-bottom: 0;
+    }
+
+    .faq-content {
+        flex-grow: 1;
+    }
+}
+/* footer*/
+   body {
+    font-family: 'poppins';
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* To make the footer stick to the bottom */
+}
+
+.content {
+    flex-grow: 1; /* Pushes the footer to the bottom */
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color:white;
+    color: rgb(0, 106, 255);
+    padding: 20px 0;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows columns to wrap on smaller screens */
+    justify-content: space-around; /* Distributes space around columns */
+    max-width: 1200px;
+    margin: 0 auto;
+     background-color: #0d5558;
+}
+
+.footer-column {
+    flex: 1; /* Distributes available space equally among columns */
+    min-width: 250px; /* Minimum width before columns start wrapping */
+    padding: 20px;
+    text-align: left;
+    color: white;
+    font-size: 14px;
+}
+
+.footer-column h3 {
+    margin-bottom: 15px;
+    font-size: 1.4em;
+      color: #fff;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+
+.footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #007bff;
+}
+
+/* Email Input and Button */
+.email-input-container {
+  display: flex; /* Enables Flexbox for the container */
+  align-items: center; /* Vertically aligns items in the center */
+  border: 1px solid #ccc; /* Adds a border to the container */
+  border-radius: 5px; /* Rounds the corners of the container */
+  overflow: hidden; /* Hides content that overflows the container */
+}
+
+#emailInput {
+  flex-grow: 1; /* Allows the input to take up available space */
+  padding: 10px;
+  border: none; /* Removes the default input border */
+  outline: none; /* Removes the outline on focus */
+}
+
+#subscribeButton {
+  padding:  15px;
+  background-color:red; /* Example background color */
+  color: white;
+  border: none; /* Removes the default button border */
+  border-radius: 0 5px 5px 0; /* Rounds only the right corners */
+  cursor: pointer;
+  font-size: 24px;
+}
+.connect-with-us {
+    background-color: #0d5558;
+    padding: 20px;
+    text-align: center;
+}
+
+.connect-with-us h2 {
+    margin-bottom: 20px;
+}
+
+/* Style for the social icons container */
+.social-icons {
+    display: flex; /* Use flexbox for horizontal alignment */
+    justify-content: center; /* Center the icons horizontally */
+    flex-wrap: wrap; /* Allow icons to wrap to the next line on smaller screens */
+    gap: 15px; /* Space between icons */
+}
+
+/* Style for individual icons (links) */
+.icon {
+    color: #333; /* Default icon color */
+    font-size: 30px; /* Icon size */
+    transition: all 0.3s ease; /* Smooth transition on hover */
+}
+
+.icon:hover {
+    transform: scale(1.2); /* Zoom effect on hover */
+}
+
+/*  Specific colors for each icon (optional)  */
+.fa-facebook-f {
+    color: #3b5998;
+}
+
+.fa-youtube {
+    color: #cd201f;
+}
+
+.fa-instagram {
+    color: #E1306C;
+}
+
+/* Media query for responsiveness */
+@media (max-width: 600px) {
+    .icon {
+        font-size: 24px; /* Slightly smaller icons on small screens */
+    }
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer-column {
+        min-width: 100%; /* Stacks columns vertically on smaller screens */
+    }
+}     
+ body {
+            font-family: 'poppins';
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+          
+        }
+
+        .info-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Two equal columns */
+            gap: 20px; /* Space between columns */
+            width: 100%;
+            height: 200px;
+            margin: 0 auto; /* Center the container */
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+    
+        
+
+          }
+
+        .info-box {
+            text-align: center;
+            padding: 15px;
+      
+            border-radius: 5px;
+        }
+
+        .info-box h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .info-box p {
+            font-size: 0.9em;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .icon-truck {
+            font-size: 2em; /* Adjust icon size */
+            color: #333; /* Black truck icon */
+            margin-bottom: 10px;
+        }
+
+        /* Responsive adjustments for smaller screens */
+        @media (max-width: 768px) {
+            .info-container {
+                grid-template-columns: 1fr; /* Stack columns on smaller screens */
+            }
+        }
